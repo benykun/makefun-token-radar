@@ -1,5 +1,11 @@
 # Launchscope — Token Launch Radar (make.fun `token-radar-01`)
 
+[![make.fun bounty](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Rank](https://make.fun/badge/token-radar-01/benykun/makefun-token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Reward](https://make.fun/badge/token-radar-01/benykun/makefun-token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Entry for the make.fun bounty [Build the best token launch radar](https://make.fun/bounty/token-radar-01).
+
 A token launch radar for the make.fun bounty "Build the best token launch radar"
 ($1,325 pool, ends Dec 14). Entry for @benytono24.
 
@@ -15,8 +21,8 @@ at `/input/snapshot.json`, scores the pre-token protocols with the model in
 `implied = TVL × peer × growth × maturity × breadth`, one function for every row:
 
 - **peer** — median market-cap/TVL of the snapshot's *live-token* protocols in the
-  same category (≥3 peers), shrunk toward the global live median (×0.214) by
-  n/(n+4), clamped [0.05, 2.5]. Categories with no live peers use the global median.
+same category (≥3 peers), shrunk toward the global live median (×0.214) by
+n/(n+4), clamped [0.05, 2.5]. Categories with no live peers use the global median.
 - **growth** — 1 + clamp(change_7d, −60, +120)/100 × 0.5.
 - **maturity** — 0.6 + min(age_days, 1095)/1095 × 0.4 (unknown age: 365).
 - **breadth** — 1 + 0.03 × min(chains − 1, 5).
